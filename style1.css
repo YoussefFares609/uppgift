@@ -1,0 +1,59 @@
+body{
+    background-color: rgb(189, 58, 58);
+}
+
+h1{
+    font-size: 50px;
+    text-align: center;
+    color: blanchedalmond;
+}
+
+
+img{
+    height: 900px;
+}
+
+.blixt{
+    display: block;
+    width: 600px;
+    height: 200px;
+    margin-top:-150px;
+}
+
+.blixt2{
+    display: block;
+    width: 600px;
+    height: 200px;
+    margin-top:-200px;
+    margin-left: 1250px;
+}
+
+p{
+    font-size: 35px;
+    color: blanchedalmond
+}
+
+.text{
+    display: grid;
+    grid-template-columns: 5fr 1fr;
+    grid-template-rows: 20vh 10vh;
+}
+
+a{
+    font-size: 40px;
+}
+
+.about1{
+    text-align: center;
+    color: black;
+    margin-top: 590px;
+    margin-left: -1350px;
+}
+
+a:visited{
+        color: black;
+}
+
+.PP{
+    border: 5px solid gold;
+}

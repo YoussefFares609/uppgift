@@ -1,0 +1,46 @@
+*{
+    background-color: rgb(189, 58, 58);
+}
+h1{
+    font-size: 50px;
+    text-align: center;
+    color: blanchedalmond;
+}
+.info{
+    border: 10px solid gold;
+    margin: 20px;
+    box-shadow: 5px 5px 35px gold;
+}
+p{
+    font-size: 25px;
+    color: blanchedalmond;
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+img{
+    display: block;
+    grid-template-columns: 5fr 1fr;
+    grid-template-rows: 20vh 10vh;
+    height: 300px;
+    width: 500px;
+    border-radius: 20px ;
+    margin: auto;
+    margin: 20px;
+    margin-left: 640px;
+    padding: 30px;
+    box-shadow: 5px 5px 30px gold;
+}
+a{
+    font-size: 40px;
+
+}
+
+.about{
+    
+    text-align: center;
+    color: black;
+}
+
+a:visited{
+        color: black;
+}
